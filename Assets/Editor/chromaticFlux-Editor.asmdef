@@ -1,0 +1,10 @@
+{
+  "name": "chromaticFlux-Editor",
+  "references": [
+    "chromaticFlux"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": []
+}
